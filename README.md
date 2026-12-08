@@ -71,7 +71,8 @@ Create the following measures:
     Analyze the results and identify useful business insights.      
 
 **Output**
+<img width="1165" height="653" alt="image" src="https://github.com/user-attachments/assets/03f77f41-2437-4a85-8e33-7d1081bdab63" />
 
 
 **Result**
-Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
+Thus, the sales data was successfully prepared and analyzed using Power BI. 
