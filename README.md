@@ -32,6 +32,7 @@ Import the Customers, Orders, Order Items, and Products datasets into Power BI.
 **4.Create DAX Measures**
 
 Create the following measures:
+```
     (i)Total Sales = SUMX(
         'Order Items',
         'Order Items'[quantity] *
@@ -41,7 +42,7 @@ Create the following measures:
     (ii)Total Orders =DISTINCTCOUNT(Orders[order_id])
     (iii) Total Quantity = SUM('Order Items'[quantity])
     (iv) Average Order Value = DIVIDE([Total Sales],[Total Orders])
-  
+```
 **5.Perform Bivariate Analysis**
 
     Category vs Sales: Use Category and [Total Sales] in a Column/Bar Chart.
